@@ -1,5 +1,10 @@
 # House Limit Mod
 
+<div align="center">
+  <img src="assets/icon.png" alt="HouseLimitMod Icon" width="128">
+</div>
+
+
 **A BepInEx plugin for Sun Haven that raises the hardcoded 8-house limit to any configured value (default: 999).**
 
 > Sun Haven is a fantasy farming sim by Pixel Sprout Studios — solo or 8-player co-op, with farming, quests, and magic. This mod removes the restrictive cap on how many houses you can build.
